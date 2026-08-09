@@ -4,7 +4,7 @@ CoverDrop is a privacy-friendly Windows desktop app that converts the first page
 
 [![Download CoverDrop 1.0.0](https://img.shields.io/badge/Download-CoverDrop%201.0.0-006bde?style=for-the-badge&logo=windows)](https://github.com/taidev/CoverDrop-Windows/releases/download/v1.0.0/CoverDrop_Windows_1.0.0_x64-setup.exe)
 
-![CoverDrop for Windows](docs/coverdrop-windows.png)
+![CoverDrop desktop app showing a selected PDF, cover preview, and export settings](docs/coverdrop-screenshot.png)
 
 ## Download and install
 
