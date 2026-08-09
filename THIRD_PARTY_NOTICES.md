@@ -29,3 +29,10 @@ Included license texts:
 ## Rust and JavaScript dependencies
 
 CoverDrop also uses Rust crates and npm packages listed in `src-tauri/Cargo.lock` and `package-lock.json`. Each dependency remains under its own license. Before redistributing a modified build, review the locked dependency set and retain all notices required by those licenses.
+
+## Inter font
+
+CoverDrop bundles the Inter typeface distributed by Google Fonts. Inter is licensed under the SIL Open Font License 1.1. The license text is retained at `third_party/licenses/INTER-OFL.txt`.
+
+- Google Fonts specimen: https://fonts.google.com/specimen/Inter
+- Google Fonts source: https://github.com/google/fonts/tree/main/ofl/inter

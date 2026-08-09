@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "identifier": "com.coverdrop.pdf-cover-extractor",
   "build": { "beforeDevCommand": "npm run dev", "devUrl": "http://localhost:1420", "beforeBuildCommand": "npm run build", "frontendDist": "../dist" },
-  "app": { "windows": [{ "title": "CoverDrop", "width": 1360, "height": 820, "minWidth": 860, "minHeight": 680, "resizable": true }], "security": { "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' asset: data:; font-src 'self'; connect-src 'self' http://localhost:1420 ws://localhost:1420" } },
+  "app": { "windows": [{ "title": "CoverDrop", "width": 1360, "height": 820, "minWidth": 860, "minHeight": 680, "resizable": true }], "security": { "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' asset: http://asset.localhost; font-src 'self'; connect-src 'self'", "devCsp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' asset: http://asset.localhost; font-src 'self'; connect-src 'self' http://localhost:1420 ws://localhost:1420", "freezePrototype": true, "assetProtocol": { "enable": true, "scope": ["$APPCACHE/previews/**"] } } },
   "bundle": {
     "active": true,
     "targets": "all",

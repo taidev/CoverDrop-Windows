@@ -2,14 +2,14 @@
 
 CoverDrop is a privacy-friendly Windows desktop app that converts the first page of a PDF into a polished cover image. This repository is the **64-bit Windows edition** for Intel and AMD PCs.
 
-[![Download CoverDrop 1.0.0](https://img.shields.io/badge/Download-CoverDrop%201.0.0-006bde?style=for-the-badge&logo=windows)](https://github.com/taidev/CoverDrop-Windows/releases/download/v1.0.0/CoverDrop-Windows-1.0.0-x64-Setup.exe)
+[![Download CoverDrop 1.0.0](https://img.shields.io/badge/Download-CoverDrop%201.0.0-006bde?style=for-the-badge&logo=windows)](https://github.com/taidev/CoverDrop-Windows/releases/download/v1.0.0/CoverDrop_Windows_1.0.0_x64-setup.exe)
 
 ![CoverDrop for Windows](docs/coverdrop-windows.png)
 
 ## Download and install
 
-- [Download the installer from the v1.0.0 release](https://github.com/taidev/CoverDrop-Windows/releases/download/v1.0.0/CoverDrop-Windows-1.0.0-x64-Setup.exe)
-- [Download the repository copy directly](https://raw.githubusercontent.com/taidev/CoverDrop-Windows/main/downloads/CoverDrop-Windows-1.0.0-x64-Setup.exe)
+- [Download CoverDrop 1.0.0 for 64-bit Windows](https://github.com/taidev/CoverDrop-Windows/releases/download/v1.0.0/CoverDrop_Windows_1.0.0_x64-setup.exe)
+- [Download the repository copy directly](https://raw.githubusercontent.com/taidev/CoverDrop-Windows/main/downloads/CoverDrop_Windows_1.0.0_x64-setup.exe)
 - [View the v1.0.0 release](https://github.com/taidev/CoverDrop-Windows/releases/tag/v1.0.0)
 
 The NSIS installer targets 64-bit Windows and installs CoverDrop for all users under `C:\Program Files\CoverDrop`. Administrator approval is required. The 1.0.0 installer is not Authenticode-signed, so Microsoft Defender SmartScreen may show an **Unknown publisher** warning. Verify the SHA-256 checksum shown in the GitHub release before running it.
@@ -18,9 +18,10 @@ The NSIS installer targets 64-bit Windows and installs CoverDrop for all users u
 
 - Convert the first page of one PDF or a whole folder of PDFs.
 - Export JPEG, PNG, WebP, or GIF images.
+- Choose 72, 96, 144, 192, or 300 PPI for automatic-size exports.
 - Resize by pixels, inches, centimetres, millimetres, or points.
 - Fit proportionally or fill and crop from a chosen anchor.
-- Preview covers before export and preserve source subfolders in batch jobs.
+- Preview covers quickly with an on-disk cache and preserve source subfolders in batch jobs.
 - Keep duplicate output names safe by numbering them automatically.
 - Use light or dark appearance without changing the source PDFs.
 

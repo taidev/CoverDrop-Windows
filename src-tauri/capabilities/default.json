@@ -3,5 +3,12 @@
   "identifier": "default",
   "description": "Permissions needed by CoverDrop's main window.",
   "windows": ["main"],
-  "permissions": ["core:default", "dialog:default", "opener:default"]
+  "permissions": [
+    "core:default",
+    "dialog:default",
+    {
+      "identifier": "opener:allow-open-url",
+      "allow": [{ "url": "https://taidev.org" }]
+    }
+  ]
 }
