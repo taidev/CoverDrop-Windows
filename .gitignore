@@ -1,0 +1,42 @@
+# JavaScript and frontend output
+node_modules/
+dist/
+*.tsbuildinfo
+npm-debug.log*
+
+# Rust and Tauri build output
+target/
+src-tauri/target/
+src-tauri/gen/
+
+# Non-Windows generated icon sets
+src-tauri/icons/android/
+src-tauri/icons/ios/
+src-tauri/icons/icon.icns
+
+# Local renderer payload (licenses are copied to third_party/licenses)
+src-tauri/binaries/**
+
+# Local/private material
+MEMORY.md
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+*.crt
+
+# Editor and OS metadata
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+
+# Temporary release files
+downloads/*.exe
+*.previous.exe
+*.tmp

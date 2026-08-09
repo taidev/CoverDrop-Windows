@@ -1,0 +1,28 @@
+[package]
+name = "coverdrop-windows"
+version = "1.0.0"
+description = "CoverDrop Windows edition — convert first PDF pages into cover images locally"
+authors = ["CoverDrop"]
+edition = "2021"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/taidev/CoverDrop-Windows"
+homepage = "https://github.com/taidev/CoverDrop-Windows"
+
+[lib]
+name = "pdf_cover_extractor_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+walkdir = "2"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "gif", "webp"] }
+uuid = { version = "1", features = ["v4"] }
+base64 = "0.22"
+webp = "0.3"
